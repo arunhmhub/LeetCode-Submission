@@ -9,4 +9,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/arunhmhub/LeetCode-Submission/tree/master/0338-counting-bits) |
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/arunhmhub/LeetCode-Submission/tree/master/0007-reverse-integer) |
 <!---LeetCode Topics End-->
