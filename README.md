@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/arunhmhub/LeetCode-Submission/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/arunhmhub/LeetCode-Submission/tree/master/0338-counting-bits) |
+| [1009-complement-of-base-10-integer](https://github.com/arunhmhub/LeetCode-Submission/tree/master/1009-complement-of-base-10-integer) |
 ## Math
 |  |
 | ------- |
